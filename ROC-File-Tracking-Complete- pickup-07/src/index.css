@@ -1,0 +1,17 @@
+/* Sets basic document styles. */
+/* Uses the browser dark theme. */
+/* Supports small screen widths. */
+/* Fills the available page height. */
+/* Keeps component styles in App.css. */
+/* Minimal document-level defaults; component styling lives in App.css. */
+:root {
+  color-scheme: dark;
+}
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
